@@ -89,11 +89,10 @@ Tüm planlar aynı indirim eğrisini kullanır: %5 indirim → %10 indirim → %
 - Puanlarla aylık (30 gün sayılır) ya da yıllık (365 gün sayılır) yenileme de yapılabilir, ama puanla alımda indirim yoktur.
 - Kime uygun: Ayda yalnızca on küsur gün kullananlar ya da Çin'e dönmeden önce sadece birkaç güne ihtiyacı olanlar. Her gün kullanıyorsanız aylık abonelik daha avantajlıdır; Temel planda ayda 14 günden fazla kullanıyorsanız aylık abone olmalısınız.
 
-## Ücretsiz deneme, davet ödülü ve router alımına dahil süre
+## Ücretsiz deneme ve davet ödülü
 
 - Deneme: Kaydolduktan sonra ana sayfadan alın, kredi kartı gerekmez; e-postanıza bir deneme kodu gönderilir, etkinleştirmek için 6 haneli kodu girersiniz; her hesap için bir kez, 30 dakika; deneme süresince router kullanılamaz.
 - Davet: Bir arkadaşınız davet bağlantınızla kaydolup ilk ödemesini tamamladığında siz ve arkadaşınız 15'er puan alırsınız; puanlar doğrudan bakiyeye eklenir, her planda aynıdır ve kişi sayısında sınır yoktur. Temel plan günde 1 puan harcar, yani 15 puan yaklaşık 15 gündür ve günlük uzatmada kullanılabilir.
-- Router alımına dahil hizmet (2 yıl veren modeller) fiyat katsayısıyla ters orantılı olarak dönüştürülür, bu yüzden her planda değer aynıdır: Temel 2 yıl, Standart 12 ay, Pro 6 ay, Elit 3 ay, Kurumsal 1 ay; Zirve'de ayrıca süre verilmez.
 
 ## Süre dolduktan sonra
 
