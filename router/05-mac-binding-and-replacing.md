@@ -6,7 +6,7 @@ Router erişimi hesaba donanım adresiyle (MAC) bağlanır: Bir router'la ilk ke
 
 ## Kurallar
 
-- Bir hesabın plana göre eşleştirebileceği router sayısı: Temel 1, Standart 2, Pro 3, Elit 4, Kurumsal 5, Zirve 6. Sınır dolmamışsa yeni router ilk bağlandığında otomatik olarak eşleştirilir.
+- Bir hesabın plana göre eşleştirebileceği router sayısı: Bireysel 1, Aile 2, Kurumsal 3, Zirve 4. Sınır dolmamışsa yeni router ilk bağlandığında otomatik olarak eşleştirilir.
 - Ters yönde bir kısıtlama yoktur: Aynı router sırayla birkaç hesapla kullanılabilir (aile üyeleri farklı hesaplarla giriş yapabilir).
 - Telefon ve bilgisayar gibi istemciler bu kısıtlamaya tabi değildir; onlar aynı anda çevrim içi cihaz sayısıyla sayılır.
 
@@ -22,4 +22,4 @@ Eski router bozulduysa ya da elinizde değilse yalnızca bağlantısını kaldı
 "Bağlama çakışması" çoğu zaman router sınırının dolmuş olmasından kaynaklanır: "Router" bölümünde kullanmadığınız birinin eşleştirmesini kaldırın ya da planı yükseltin.
 
 ---
-[LeoTun](https://www.leotun.com/tr?utm_source=github&utm_content=router-05) ekibi hazırladı · Sorunuz mu var? [İletişim sayfasına](https://www.leotun.com/tr/contact?utm_source=github&utm_content=router-05) bakın (gruplar, e-posta ve destek orada listeleniyor) · Kaydolun, 30 dakika ücretsiz deneyin; davet ettiğiniz bir arkadaşınız ödeme yaparsa ikiniz de 15'er puan (Temel planda yaklaşık 15 gün) kazanırsınız, süresiz geçerli bir kampanya
+[LeoTun](https://www.leotun.com/tr?utm_source=github&utm_content=router-05) ekibi hazırladı · Sorunuz mu var? [İletişim sayfasına](https://www.leotun.com/tr/contact?utm_source=github&utm_content=router-05) bakın (gruplar, e-posta ve destek orada listeleniyor) · Kaydolun, 30 dakika ücretsiz deneyin; davet ettiğiniz bir arkadaşınız ödeme yaparsa ikiniz de 15'er puan (Bireysel planda yaklaşık 15 gün) kazanırsınız, süresiz geçerli bir kampanya
